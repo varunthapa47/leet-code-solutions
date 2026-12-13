@@ -30,6 +30,7 @@ class Solution {
 
   }
 
+  // Time Complexity O(log(min(n)))
   public double findMedianSortedArrays2(int[] nums1, int[] nums2) {
 
     if (nums1.length > nums2.length)
